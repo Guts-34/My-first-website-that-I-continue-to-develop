@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="SyntaxForge">
+  <meta name="keywords" content="html, css, websitesi">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Codexium About</title>
+
+  <!-- 🟢 Login kontrolü (tarayıcı kapanınca logout) -->
+  <script>
+    if (sessionStorage.getItem("loggedIn") !== "true") {
+      window.location.href = "login.html";
+    }
+  </script>
+
+  <link rel="stylesheet" href="about.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+  <header>
+    <h2 class="logo">CODEXIUM</h2>
+    <nav class="navigation">
+      <a href="index.html.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="service.html">Service</a>
+      <a href="#" onclick="logout()">Logout</a>
+    </nav>
+  </header>
+
+  <section class="home">
+    <div class="home-img">
+      <img src="fotoğraflar/" alt="">
+    </div>
+    <div class="home-content">
+      <h1>Hi, It's <span>Melih</span></h1>
+      <h3 class="typing-text">I'm a <span></span></h3>
+      <p>
+        Obsessed with web design & coding, always cooking up creative projects.
+        Tech + design = inspo. Learning nonstop, pushing limits, and having fun along the way.
+      </p>
+
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://github.com/Guts-34" target="_blank"><i class="fa-brands fa-github"></i></a>
+        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=codexium@example.com&su=İş%20Birliği%20Teklifi&body=Merhaba%20Melih,%0AProjeni%20gördüm%20ve%20birlikte%20çalışmak%20isterim."
+         target="_blank" class="btn">Hire me</a>
+    </div>
+  </section>
+
+  <script>
+    // 🟢 Logout fonksiyonu
+    function logout() {
+      sessionStorage.removeItem("loggedIn");
+      sessionStorage.removeItem("currentUser");
+      window.location.href = "login.html";
+    }
+  </script>
+
+  <script src="login.js"></script>
+
+</body>
+</html>

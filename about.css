@@ -1,0 +1,205 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'poppins', 'sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+header {
+  position: fixed;
+  top: 20px;
+  left: 0;
+  width: 96%;                   
+  margin: 0 2%;                  
+  height: 70px;
+  background: rgb(6, 129, 92);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 80px;
+  border-radius: 30px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.25);
+  z-index: 1000;
+  transition: 0.3s ease;
+}
+
+
+.logo {
+    font-size: 2em;
+    color: #f9f9f9;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+
+.navigation a {
+    text-decoration: none;
+    color: #f9f9f9;
+    padding: 8px 18px;
+    border-radius: 30px;
+    margin: 0 5px;
+    font-weight: 600;
+    transition: 0.3s;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.navigation a:hover {
+    background-color: #f9f9f9;
+    color: rgb(6, 129, 92);
+}
+.codexıum {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Montserrat', sans-serif;
+} 
+
+
+
+
+section{
+    min-height: 100vh;
+    padding: 5rem 9% 5rem;
+}
+
+.home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8rem;
+    background-color: rgb(255, 255, 255);
+}
+
+.home .home-content h1{
+    font-size: 6rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+span{
+    color: rgb(6, 129, 92);
+}
+
+.home-content h3{
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.home-content p{
+    font-size: 1.6rem;
+}
+
+.home-img{
+    border-radius: 50%;
+}
+
+.home-img img{
+    position: relative;
+    width: 32vw;
+    border-radius: 50%;
+    box-shadow: 0 0 25px solid #ffffff;
+    cursor: pointer;
+    transition: 0.2s linear;
+}
+
+.home-img img:hover{
+    font-size: 1.8rem;
+    font-weight: 500;
+}
+
+.social-icons a{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 4rem;
+    height: 4rem;
+    background-color: transparent;
+    border: 0.2rem solid rgb(6, 129, 92);
+    font-size: 2rem;
+    border-radius: 50%;
+    margin: 3rem 1.5rem 3rem 0;
+    transition: 0.3s ease;
+    color: rgb(6, 129, 92);
+    text-decoration: none;
+}
+
+.social-icons a:hover{
+    color: black;
+    transform: scale(1.3) translateY(-5px);
+    background-color: rgb(6, 129, 92);
+    box-shadow: 0  0 25px rgb(6, 129, 92);
+}
+
+.btn{
+    display: inline-block;
+    padding: 1rem 2.8rem;
+    background-color: rgb(6, 129, 92);
+    border-radius: 4rem;
+    font-size: 1.6rem;
+    color:rgb(255, 255, 255);
+    letter-spacing: 0.3rem;
+    font-weight: 600;
+    border: 2px solid rgb(7, 100, 72);
+    transition: 0.3s ease;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    text-decoration: none;
+
+}
+
+.btn:hover{
+    transform: scale3d(1.03);
+    background-color: rgb(6, 129, 92);
+    color: black;
+    box-shadow: 0 0 25px rgb(6, 129, 92);
+}
+
+.typing-text{
+    font-size: 34px;
+    font-weight: 600;
+    min-width: 280px;
+}
+
+.typing-text span{
+    position: relative;
+}
+
+.typing-text span::before{
+    content: "software Developer";
+    color: rgb(6, 129, 92);
+    animation: words 20s infinite;
+}
+
+
+@keyframes cursor{
+    to{
+        border-left: 3px solid #ffffff;
+    }
+}
+
+@keyframes words{
+    0%, 20%{
+        content: "Web Developer";
+    }
+    21%, 40%{
+        content: "Developer";
+    }
+    41%, 60%{
+        content: "Web Designer";
+    }
+    61%, 80%{
+        content: "Youtuber";
+    }
+    81%, 100%{
+        content: "Script Writer";
+    }
+}

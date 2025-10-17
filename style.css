@@ -1,0 +1,110 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'poppins', 'sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+header {
+  position: fixed;
+  top: 20px;
+  left: 0;
+  width: 96%;                   
+  margin: 0 2%;                  
+  height: 70px;
+  background: rgb(6, 129, 92);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 80px;
+  border-radius: 30px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.25);
+  z-index: 1000;
+  transition: 0.3s ease;
+
+
+}.logo {
+    font-size: 2em;
+    color: #f9f9f9;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+
+.navigation a {
+    text-decoration: none;
+    color: #f9f9f9;
+    padding: 8px 18px;
+    border-radius: 30px;
+    margin: 0 5px;
+    font-weight: 600;
+    transition: 0.3s;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.navigation a:hover {
+    background-color: #f9f9f9;
+    color: rgb(6, 129, 92);
+}
+.codexıum {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Montserrat', sans-serif;
+} 
+
+#text {
+    position: absolute;
+    font-size: 5em;
+    color: rgb(39, 38, 38);
+}
+
+#text {
+    position: absolute;
+    font-size: 5em;
+    color: rgb(39, 38, 38);
+    opacity: 0.5;
+    transform: scale(0.5);
+    animation: growIn 1.5s ease-out forwards;
+}
+
+@keyframes growIn {
+    from {
+        transform: scale(0.5);
+        opacity: 0.5;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Mobil uyumluluk için */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+    padding: 0;
+    margin: 0;
+
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    display: flex;
+    flex-wrap: wrap;         /* Taşma olursa alta geçsin */
+    justify-content: center; /* Ortala */
+    gap: 8px;                /* Linkler arasında boşluk */
+    padding: 10px;
+  }
+}
+
+
